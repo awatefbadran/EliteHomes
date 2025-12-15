@@ -1,0 +1,114 @@
+
+@media (max-width: 768px) {
+
+ .navbar .drop-d {
+    width: 100vw ;
+    left: 0 ;
+    transform: none;
+    padding: 20px ;
+  }
+ .dropdown-menu {
+    max-height: 60vh;    
+    overflow-y: auto;     
+    overflow-x: hidden;   
+  }
+
+  .dropdown-menu .row {
+    flex-direction: column;
+  }
+
+  .mega-dropdown .row > div {
+    width: 100% ;
+    margin-bottom: 25px;
+  }
+.custom-link::before {
+    content: "";
+    bottom: 0;
+    height: 2px;
+    width: 0%;
+    position: absolute;
+    background-color: #8e52ff;
+    transition: all 0.5s;
+}
+.custom-link:hover::before , .custom-link:focus:before ,.custom-link.active::before{
+    width: 15%;
+    color: #8e52ff;
+}
+  .prop-img {
+    width: 50px ;
+    height: 50px ;
+  }
+
+
+  .section-title {
+    font-size: 16px ;
+  }
+  .prop-name {
+    font-size: 14px;
+  }
+  .prop-info {
+    font-size: 12px ;
+  }
+
+  .property-item {
+    margin-bottom: 15px;
+  }
+
+
+  .location-card {
+    padding: 18px ;
+    border-radius: 10px ;
+    background-size: cover;
+  }
+
+
+  .resource-box {
+    padding: 15px ;
+  }
+
+  .icon-purple,
+  .icon-green {
+    font-size: 18px;
+  }
+
+
+  .mega-dropdown p {
+    margin-bottom: 5px ;
+  }
+.custom-link:hover::before{
+    width: fit-content;
+    }
+    .main-section{
+
+        padding-top: 60px;
+    }
+.properties-grid {
+  display: grid;
+   gap: 20px;
+grid-template-columns: repeat(1, 1fr);
+    grid-template-areas:"box1 "
+    " box2 "
+    " box3 "
+    "box4"
+}
+.my-grid {
+   
+    grid-template-columns: repeat(1, 1fr);
+   grid-template-areas: "service1"
+   " service2 "
+   "service3"
+   " service4 "
+  
+   ;  
+    gap: 20px;
+}
+.contact-grid {
+  
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-areas: 
+        "contact-1 "
+        "contact-3"
+        "contact-2";
+    gap: 20px;
+}
+}
